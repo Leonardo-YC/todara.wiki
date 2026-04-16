@@ -1,5 +1,3 @@
-# ⚙️ Stack Tecnológico
-
 Todara utiliza un stack full-stack moderno, altamente tipado y orientado al rendimiento Serverless.
 
 ## 🏗️ Core
