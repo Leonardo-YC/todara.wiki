@@ -1,4 +1,6 @@
-- [🏠 Inicio](Home)
+**[🏠 Inicio](Home)**
+
+---
 
 - **📚 Guía General**
   - [✨ Características y Filosofía](caracteristicas)
