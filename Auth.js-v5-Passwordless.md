@@ -1,5 +1,3 @@
-# 🔐 Auth.js v5 Passwordless
-
 La seguridad en Todara se basa en un modelo "Passwordless" (sin contraseñas) para reducir la fricción y aumentar la seguridad contra brechas de datos.
 
 ## 🧩 Flujo de Autenticación
