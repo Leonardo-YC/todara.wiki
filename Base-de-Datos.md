@@ -1,5 +1,3 @@
-# 🗄️ Base de Datos (Neon + Drizzle)
-
 Todara emplea una arquitectura de base de datos relacional orientada a la nube.
 
 ## ☁️ Neon DB (PostgreSQL Serverless)
