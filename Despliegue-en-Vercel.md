@@ -1,5 +1,3 @@
-# ☁️ Despliegue en Vercel
-
 Todara está optimizado para su despliegue continuo en **Vercel**, aprovechando sus capacidades nativas para Next.js.
 
 ## ⚙️ Configuración del Entorno de Producción
