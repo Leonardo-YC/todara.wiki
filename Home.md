@@ -50,3 +50,14 @@ Si es tu primera vez explorando el código fuente de Todara, te recomendamos seg
 
 ---
 > **Nota de Ingeniería:** Todara está en constante evolución "Viviendo el proceso". Esta documentación se actualiza conforme el MVP escala y se integran nuevas funcionalidades basadas en el feedback real de uso.
+
+---
+
+## Autor
+
+**Leonardo Yupán Crúz** — Desarrollador Full-Stack & Estudiante de Ingeniería de Software.
+
+- GitHub: [@Leonardo-YC](https://github.com/Leonardo-YC)
+- LinkedIn: [Leonardo Yupán Crúz](https://linkedin.com)
+
+© 2026 Leonardo Yupán Crúz. Uso educativo y profesional. Ver LICENSE.
