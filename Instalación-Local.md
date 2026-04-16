@@ -1,5 +1,3 @@
-# 💻 Instalación Local
-
 Guía paso a paso para levantar Todara en un entorno de desarrollo.
 
 ## 📋 Requisitos
