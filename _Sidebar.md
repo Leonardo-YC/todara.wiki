@@ -4,7 +4,7 @@
 
 - **📚 Guía General**
   - [✨ Características y Filosofía](Características-y-Filosofía)
-  - [🐾 La experiencia Sofi (UI/UX)](experiencia-sofi)
+  - [🐾 La experiencia Sofi (UI/UX)](Experiencia-(UI/UX))
 
 - **🛠️ Ingeniería y Arquitectura**
   - [⚙️ Stack Tecnológico](tech-stack)
