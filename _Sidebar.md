@@ -3,7 +3,7 @@
 ---
 
 - **📚 Guía General**
-  - [✨ Características y Filosofía](caracteristicas)
+  - [✨ Características y Filosofía](Características y Filosofía)
   - [🐾 La experiencia Sofi (UI/UX)](experiencia-sofi)
 
 - **🛠️ Ingeniería y Arquitectura**
