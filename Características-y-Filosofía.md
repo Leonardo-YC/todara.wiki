@@ -1,5 +1,3 @@
-# ✨ Características y Filosofía
-
 Todara nace bajo la premisa de que el software de productividad no tiene que ser un formulario gris y aburrido. Hemos adoptado un enfoque de desarrollo centrado en la calidad y la experiencia de usuario.
 
 ## 🏛️ El Concepto "Boutique"
