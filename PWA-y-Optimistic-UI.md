@@ -1,5 +1,3 @@
-# ⚡ PWA y Optimistic UI
-
 Para cumplir la promesa de una experiencia fluida y de "alta disponibilidad", Todara implementa tecnologías avanzadas en el navegador del cliente.
 
 ## 📱 Progressive Web App (PWA)
