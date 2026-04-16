@@ -1,5 +1,3 @@
-# 🐾 La experiencia Sofi (UI/UX)
-
 La UI de Todara está diseñada para conectar emocionalmente con el usuario, y el eje central de esta experiencia es **Sofi**, nuestra mascota Schnauzer interactiva.
 
 ## 🐶 El Rol de Sofi
