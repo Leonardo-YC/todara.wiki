@@ -13,3 +13,7 @@
 - **🚀 DevOps y Operaciones**
   - [💻 Instalación Local](instalacion-local)
   - [☁️ Despliegue en Vercel](despliegue)
+
+---
+
+*© 2026 Leonardo Yupán Crúz*
